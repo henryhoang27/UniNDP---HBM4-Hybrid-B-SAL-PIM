@@ -1,0 +1,113 @@
+# =========================================================
+# HBM4 HYBRID SAL-PIM CONFIG (FINAL CLEAN VERSION)
+# time interval: 1ns
+# =========================================================
+
+# ==============================
+# DATA PRECISION
+# ==============================
+data_pr: 16   # bits
+
+# ==============================
+# DEVICE LEVEL (SUBARRAY + BANK)
+# ==============================
+ro: 32768
+co: 64
+
+# ?? MUST match SIMD derivation
+co_w: 256   # -> SIMD = 16
+
+# ==============================
+# BANK ORGANIZATION
+# ==============================
+bg: 4
+ba: 4   # 16 banks total (enables B-ALU style reduction)
+
+# ==============================
+# PIM CORES (S-ALU)
+# ==============================
+de_pu:
+- 16   # ? matches frontend device_pu_num
+
+# ==============================
+# LOCAL SRAM BUFFER (CRITICAL)
+# ==============================
+# Acts as reuse buffer for B-ALU pipeline
+de_pu_bf: 32768     # 32KB SRAM
+de_pu_inbuf: 4096   # input staging buffer
+
+de_pu_bf_rl: 1
+de_pu_bf_wl: 1
+
+# ==============================
+# SIMD WIDTH (FIXED)
+# ==============================
+# ? removed 32 (was conflicting)
+de_pu_w:
+- 1
+- 1
+- 16   # ? matches co_w / data_pr
+
+# ==============================
+# GLOBAL BUFFER (unused)
+# ==============================
+de_gb: 0
+de_gb_rl: 1
+de_gb_wl: 1
+
+# ==============================
+# RANK LEVEL
+# ==============================
+de: 1
+de_w: 128
+
+ra_pu: 0
+ra_pu_bf: 0
+ra_pu_bf_rl: 1
+ra_pu_bf_wl: 1
+
+ra_gb: 0
+ra_gb_rl: 1
+ra_gb_wl: 1
+
+# ==============================
+# CHANNEL LEVEL (C-ALU)
+# ==============================
+ra: 1
+
+ch: 64
+ch_w: 128
+
+# ?? Explicit C-ALU modeling (NEW)
+ch_group: 4   # matches frontend channel_group_size
+
+# ==============================
+# SYSTEM LEVEL
+# ==============================
+host_w: 256
+host_t: 1
+
+# ?? used for reduction latency (C-ALU effect)
+host_reduce_t: 1
+
+# ==============================
+# TIMING (HBM-like)
+# ==============================
+tCCDL: 2
+tCCDS: 1
+tRCDWR: 10
+tRCDRD: 12
+tRP: 12
+tWR: 12
+tRTPL: 4
+tWTRL: 6
+tRTRS: 1
+
+RL: 16
+WL: 8
+BL: 4
+
+# ==============================
+# SAFETY / COMPILER SUPPORT
+# ==============================
+require_power_of_2: false
