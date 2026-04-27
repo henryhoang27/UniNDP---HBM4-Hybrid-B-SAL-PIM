@@ -1,0 +1,189 @@
+usage: compile.py [-h] [--architecture ARCHITECTURE] [--name NAME]
+                  [--workspacedir WORKSPACEDIR] [--outdir OUTDIR]
+                  [--workload WORKLOAD]
+                  [--workloadsize WORKLOADSIZE [WORKLOADSIZE ...]] [--po2]
+                  [--cmdthre CMDTHRE] [--topk TOPK] [--quicksearch]
+                  [--allow_under_ultize] [--puinbuf PUINBUF]
+                  [--puoutbuf PUOUTBUF] [--puslowdown PUSLOWDOWN]
+compile.py: error: argument --workload/-W: expected one argument
+Compile.py loaded (ANALYTICAL MODE)
+usage: compile.py [-h] [--architecture ARCHITECTURE] [--name NAME]
+                  [--workspacedir WORKSPACEDIR] [--outdir OUTDIR]
+                  [--workload WORKLOAD]
+                  [--workloadsize WORKLOADSIZE [WORKLOADSIZE ...]] [--po2]
+                  [--cmdthre CMDTHRE] [--topk TOPK] [--quicksearch]
+                  [--allow_under_ultize] [--puinbuf PUINBUF]
+                  [--puoutbuf PUOUTBUF] [--puslowdown PUSLOWDOWN]
+compile.py: error: unrecognized arguments:  
+Compile.py loaded (ANALYTICAL MODE)
+usage: compile.py [-h] [--architecture ARCHITECTURE] [--name NAME]
+                  [--workspacedir WORKSPACEDIR] [--outdir OUTDIR]
+                  [--workload WORKLOAD]
+                  [--workloadsize WORKLOADSIZE [WORKLOADSIZE ...]] [--po2]
+                  [--cmdthre CMDTHRE] [--topk TOPK] [--quicksearch]
+                  [--allow_under_ultize] [--puinbuf PUINBUF]
+                  [--puoutbuf PUOUTBUF] [--puslowdown PUSLOWDOWN]
+compile.py: error: unrecognized arguments:  
+Compile.py loaded (ANALYTICAL MODE)
+usage: compile.py [-h] [--architecture ARCHITECTURE] [--name NAME]
+                  [--workspacedir WORKSPACEDIR] [--outdir OUTDIR]
+                  [--workload WORKLOAD]
+                  [--workloadsize WORKLOADSIZE [WORKLOADSIZE ...]] [--po2]
+                  [--cmdthre CMDTHRE] [--topk TOPK] [--quicksearch]
+                  [--allow_under_ultize] [--puinbuf PUINBUF]
+                  [--puoutbuf PUOUTBUF] [--puslowdown PUSLOWDOWN]
+compile.py: error: unrecognized arguments:  
+Compile.py loaded (ANALYTICAL MODE)
+usage: compile.py [-h] [--architecture ARCHITECTURE] [--name NAME]
+                  [--workspacedir WORKSPACEDIR] [--outdir OUTDIR]
+                  [--workload WORKLOAD]
+                  [--workloadsize WORKLOADSIZE [WORKLOADSIZE ...]] [--po2]
+                  [--cmdthre CMDTHRE] [--topk TOPK] [--quicksearch]
+                  [--allow_under_ultize] [--puinbuf PUINBUF]
+                  [--puoutbuf PUOUTBUF] [--puslowdown PUSLOWDOWN]
+compile.py: error: unrecognized arguments:  
+Compile.py loaded (ANALYTICAL MODE)
+usage: compile.py [-h] [--architecture ARCHITECTURE] [--name NAME]
+                  [--workspacedir WORKSPACEDIR] [--outdir OUTDIR]
+                  [--workload WORKLOAD]
+                  [--workloadsize WORKLOADSIZE [WORKLOADSIZE ...]] [--po2]
+                  [--cmdthre CMDTHRE] [--topk TOPK] [--quicksearch]
+                  [--allow_under_ultize] [--puinbuf PUINBUF]
+                  [--puoutbuf PUOUTBUF] [--puslowdown PUSLOWDOWN]
+compile.py: error: unrecognized arguments:  
+Compile.py loaded (ANALYTICAL MODE)
+usage: compile.py [-h] [--architecture ARCHITECTURE] [--name NAME]
+                  [--workspacedir WORKSPACEDIR] [--outdir OUTDIR]
+                  [--workload WORKLOAD]
+                  [--workloadsize WORKLOADSIZE [WORKLOADSIZE ...]] [--po2]
+                  [--cmdthre CMDTHRE] [--topk TOPK] [--quicksearch]
+                  [--allow_under_ultize] [--puinbuf PUINBUF]
+                  [--puoutbuf PUOUTBUF] [--puslowdown PUSLOWDOWN]
+compile.py: error: unrecognized arguments:  
+Compile.py loaded (ANALYTICAL MODE)
+usage: compile.py [-h] [--architecture ARCHITECTURE] [--name NAME]
+                  [--workspacedir WORKSPACEDIR] [--outdir OUTDIR]
+                  [--workload WORKLOAD]
+                  [--workloadsize WORKLOADSIZE [WORKLOADSIZE ...]] [--po2]
+                  [--cmdthre CMDTHRE] [--topk TOPK] [--quicksearch]
+                  [--allow_under_ultize] [--puinbuf PUINBUF]
+                  [--puoutbuf PUOUTBUF] [--puslowdown PUSLOWDOWN]
+compile.py: error: unrecognized arguments:  
+Compile.py loaded (ANALYTICAL MODE)
+usage: compile.py [-h] [--architecture ARCHITECTURE] [--name NAME]
+                  [--workspacedir WORKSPACEDIR] [--outdir OUTDIR]
+                  [--workload WORKLOAD]
+                  [--workloadsize WORKLOADSIZE [WORKLOADSIZE ...]] [--po2]
+                  [--cmdthre CMDTHRE] [--topk TOPK] [--quicksearch]
+                  [--allow_under_ultize] [--puinbuf PUINBUF]
+                  [--puoutbuf PUOUTBUF] [--puslowdown PUSLOWDOWN]
+compile.py: error: unrecognized arguments:  
+Compile.py loaded (ANALYTICAL MODE)
+usage: compile.py [-h] [--architecture ARCHITECTURE] [--name NAME]
+                  [--workspacedir WORKSPACEDIR] [--outdir OUTDIR]
+                  [--workload WORKLOAD]
+                  [--workloadsize WORKLOADSIZE [WORKLOADSIZE ...]] [--po2]
+                  [--cmdthre CMDTHRE] [--topk TOPK] [--quicksearch]
+                  [--allow_under_ultize] [--puinbuf PUINBUF]
+                  [--puoutbuf PUOUTBUF] [--puslowdown PUSLOWDOWN]
+compile.py: error: unrecognized arguments:  
+Compile.py loaded (ANALYTICAL MODE)
+usage: compile.py [-h] [--architecture ARCHITECTURE] [--name NAME]
+                  [--workspacedir WORKSPACEDIR] [--outdir OUTDIR]
+                  [--workload WORKLOAD]
+                  [--workloadsize WORKLOADSIZE [WORKLOADSIZE ...]] [--po2]
+                  [--cmdthre CMDTHRE] [--topk TOPK] [--quicksearch]
+                  [--allow_under_ultize] [--puinbuf PUINBUF]
+                  [--puoutbuf PUOUTBUF] [--puslowdown PUSLOWDOWN]
+compile.py: error: unrecognized arguments:  
+Compile.py loaded (ANALYTICAL MODE)
+usage: compile.py [-h] [--architecture ARCHITECTURE] [--name NAME]
+                  [--workspacedir WORKSPACEDIR] [--outdir OUTDIR]
+                  [--workload WORKLOAD]
+                  [--workloadsize WORKLOADSIZE [WORKLOADSIZE ...]] [--po2]
+                  [--cmdthre CMDTHRE] [--topk TOPK] [--quicksearch]
+                  [--allow_under_ultize] [--puinbuf PUINBUF]
+                  [--puoutbuf PUOUTBUF] [--puslowdown PUSLOWDOWN]
+compile.py: error: unrecognized arguments:  
+Compile.py loaded (ANALYTICAL MODE)
+usage: compile.py [-h] [--architecture ARCHITECTURE] [--name NAME]
+                  [--workspacedir WORKSPACEDIR] [--outdir OUTDIR]
+                  [--workload WORKLOAD]
+                  [--workloadsize WORKLOADSIZE [WORKLOADSIZE ...]] [--po2]
+                  [--cmdthre CMDTHRE] [--topk TOPK] [--quicksearch]
+                  [--allow_under_ultize] [--puinbuf PUINBUF]
+                  [--puoutbuf PUOUTBUF] [--puslowdown PUSLOWDOWN]
+compile.py: error: unrecognized arguments:  
+Compile.py loaded (ANALYTICAL MODE)
+usage: compile.py [-h] [--architecture ARCHITECTURE] [--name NAME]
+                  [--workspacedir WORKSPACEDIR] [--outdir OUTDIR]
+                  [--workload WORKLOAD]
+                  [--workloadsize WORKLOADSIZE [WORKLOADSIZE ...]] [--po2]
+                  [--cmdthre CMDTHRE] [--topk TOPK] [--quicksearch]
+                  [--allow_under_ultize] [--puinbuf PUINBUF]
+                  [--puoutbuf PUOUTBUF] [--puslowdown PUSLOWDOWN]
+compile.py: error: unrecognized arguments:  
+Compile.py loaded (ANALYTICAL MODE)
+usage: compile.py [-h] [--architecture ARCHITECTURE] [--name NAME]
+                  [--workspacedir WORKSPACEDIR] [--outdir OUTDIR]
+                  [--workload WORKLOAD]
+                  [--workloadsize WORKLOADSIZE [WORKLOADSIZE ...]] [--po2]
+                  [--cmdthre CMDTHRE] [--topk TOPK] [--quicksearch]
+                  [--allow_under_ultize] [--puinbuf PUINBUF]
+                  [--puoutbuf PUOUTBUF] [--puslowdown PUSLOWDOWN]
+compile.py: error: unrecognized arguments:  
+Compile.py loaded (ANALYTICAL MODE)
+usage: compile.py [-h] [--architecture ARCHITECTURE] [--name NAME]
+                  [--workspacedir WORKSPACEDIR] [--outdir OUTDIR]
+                  [--workload WORKLOAD]
+                  [--workloadsize WORKLOADSIZE [WORKLOADSIZE ...]] [--po2]
+                  [--cmdthre CMDTHRE] [--topk TOPK] [--quicksearch]
+                  [--allow_under_ultize] [--puinbuf PUINBUF]
+                  [--puoutbuf PUOUTBUF] [--puslowdown PUSLOWDOWN]
+compile.py: error: unrecognized arguments:  
+Compile.py loaded (ANALYTICAL MODE)
+usage: compile.py [-h] [--architecture ARCHITECTURE] [--name NAME]
+                  [--workspacedir WORKSPACEDIR] [--outdir OUTDIR]
+                  [--workload WORKLOAD]
+                  [--workloadsize WORKLOADSIZE [WORKLOADSIZE ...]] [--po2]
+                  [--cmdthre CMDTHRE] [--topk TOPK] [--quicksearch]
+                  [--allow_under_ultize] [--puinbuf PUINBUF]
+                  [--puoutbuf PUOUTBUF] [--puslowdown PUSLOWDOWN]
+compile.py: error: unrecognized arguments:  
+Compile.py loaded (ANALYTICAL MODE)
+usage: compile.py [-h] [--architecture ARCHITECTURE] [--name NAME]
+                  [--workspacedir WORKSPACEDIR] [--outdir OUTDIR]
+                  [--workload WORKLOAD]
+                  [--workloadsize WORKLOADSIZE [WORKLOADSIZE ...]] [--po2]
+                  [--cmdthre CMDTHRE] [--topk TOPK] [--quicksearch]
+                  [--allow_under_ultize] [--puinbuf PUINBUF]
+                  [--puoutbuf PUOUTBUF] [--puslowdown PUSLOWDOWN]
+compile.py: error: unrecognized arguments:  
+Compile.py loaded (ANALYTICAL MODE)
+usage: compile.py [-h] [--architecture ARCHITECTURE] [--name NAME]
+                  [--workspacedir WORKSPACEDIR] [--outdir OUTDIR]
+                  [--workload WORKLOAD]
+                  [--workloadsize WORKLOADSIZE [WORKLOADSIZE ...]] [--po2]
+                  [--cmdthre CMDTHRE] [--topk TOPK] [--quicksearch]
+                  [--allow_under_ultize] [--puinbuf PUINBUF]
+                  [--puoutbuf PUOUTBUF] [--puslowdown PUSLOWDOWN]
+compile.py: error: unrecognized arguments:  
+Compile.py loaded (ANALYTICAL MODE)
+usage: compile.py [-h] [--architecture ARCHITECTURE] [--name NAME]
+                  [--workspacedir WORKSPACEDIR] [--outdir OUTDIR]
+                  [--workload WORKLOAD]
+                  [--workloadsize WORKLOADSIZE [WORKLOADSIZE ...]] [--po2]
+                  [--cmdthre CMDTHRE] [--topk TOPK] [--quicksearch]
+                  [--allow_under_ultize] [--puinbuf PUINBUF]
+                  [--puoutbuf PUOUTBUF] [--puslowdown PUSLOWDOWN]
+compile.py: error: unrecognized arguments:  
+Compile.py loaded (ANALYTICAL MODE)
+usage: compile.py [-h] [--architecture ARCHITECTURE] [--name NAME]
+                  [--workspacedir WORKSPACEDIR] [--outdir OUTDIR]
+                  [--workload WORKLOAD]
+                  [--workloadsize WORKLOADSIZE [WORKLOADSIZE ...]] [--po2]
+                  [--cmdthre CMDTHRE] [--topk TOPK] [--quicksearch]
+                  [--allow_under_ultize] [--puinbuf PUINBUF]
+                  [--puoutbuf PUOUTBUF] [--puslowdown PUSLOWDOWN]
+compile.py: error: unrecognized arguments:  
+Compile.py loaded (ANALYTICAL MODE)
